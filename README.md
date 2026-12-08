@@ -1,24 +1,33 @@
-# AJ Smiles For Miles — Sample Storefront
+# AJ Smiles For Miles
 
-The original storefront (same layout, pages, cart, checkout and behaviour), rebranded for **AJ Smiles For Miles** — "Your One-Stop Custom Gifting Store" (Photo Frames | Custom Gifts | Corporate & Return Gifts).
+Static storefront and admin dashboard.
 
-- **No Firebase / backend.** Cart, wishlist, orders and login live in the browser's localStorage.
-- **10 sample photo-frame products** in `js/data.js` (5 categories). Images are generated SVGs in `assets/products`, `assets/categories`, `assets/banners` — replace with real photos.
-- Checkout (COD + simulated online payment) → "Order Placed Successfully" popup → Track Order all work as a demo. No money moves.
+## Project structure
+- `index.html`, `css/`, `js/` — storefront
+- `admin/` — admin dashboard
+- `assets/` — logos, banners, product images, posters and store photos
 
-## Run
+## Connected services
+- Firebase project: `ajsmiles-c4cde`
+- Firestore and Firebase Authentication are used by the storefront/admin code.
+- Cloudinary is used for product image uploads from the admin dashboard.
+- EmailJS is configured for shipped-order emails.
+
+The Firebase web configuration, EmailJS public key, and Cloudinary unsigned upload preset are browser-side values. They are not private credentials, but the Firebase security rules, Authentication access, and Cloudinary upload preset restrictions must be configured securely in their respective dashboards. Never add service-account JSON files, private keys, passwords, or `.env` secrets to this repository.
+
+## Run locally
+From this folder, run:
+
+```bash
+python -m http.server 8000
 ```
-python3 -m http.server 8000
-```
-Open http://localhost:8000 (or upload the folder to any static host).
 
-## Edit
-- `js/site-config.js` — WhatsApp number (917598942203), Facebook, hero banners, headings, marquee, trust bar, shipping.
-- `js/data.js` — products, categories, occasions, price tiers, reviews, FAQs, policies.
-- `css/style.css` — original base styles.
-- `css/aj-redesign.css` — the red & white redesign layer (loaded after `style.css`): colour/type tokens at the top of `:root`, then header, hero, categories, cards, footer, effects.
-- `js/fx.js` — small cosmetic effects (scroll progress bar, floating header state, tap ripple, pointer light). Honors `prefers-reduced-motion`.
-- `assets/` — logo, favicon, share image.
+Then open `http://localhost:8000`.
 
-## Before going live
-Sample prices, reviews and photos are placeholders; payments and orders are simulated; real orders need a backend or payment gateway.
+For Firebase-backed features, host the site on an allowed domain and verify the Firebase Authentication and Firestore configuration in the Firebase Console. This ZIP does not include Firestore security rules or Firebase deployment configuration.
+
+## Before deploying
+- Verify Firestore rules and admin role checks in the Firebase Console.
+- Restrict the Cloudinary unsigned upload preset as much as possible.
+- Confirm the EmailJS template and service are configured.
+- Test admin sign-in, product updates, checkout/order flow and email notifications.
