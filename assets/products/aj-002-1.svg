@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Matte Black Gallery Frame"><defs>
+    <linearGradient id="f4_wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2ece3"/><stop offset="1" stop-color="#e3d9cb"/></linearGradient>
+    <radialGradient id="f4_glow" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="f4_gr" width="120" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)">
+      <path d="M0 3 Q30 0 60 4 T120 3 M0 9 Q35 12 70 8 T120 10" stroke="#000" stroke-opacity=".18" stroke-width="1.2" fill="none"/></pattern>
+    <filter id="f4_shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2b1d12" flood-opacity=".32"/></filter>
+    <filter id="f4_soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2b1d12" flood-opacity=".28"/></filter>
+  </defs><rect width="800" height="1000" fill="url(#f4_wall)"/><rect width="800" height="1000" fill="url(#f4_glow)"/><g filter="url(#f4_shadow)"><g>
+    <rect x="130" y="130" width="540" height="720" fill="#1b1b1b"/>
+    <path d="M130,130 H670 L632.2,167.8 H167.8Z" fill="#3b3b3b" opacity=".55"/>
+    <path d="M130,850 H670 L632.2,812.2 H167.8Z" fill="#050505" opacity=".6"/>
+    <path d="M130,130 V850 L167.8,812.2 V167.8Z" fill="#3b3b3b" opacity=".25"/>
+    <path d="M670,130 V850 L632.2,812.2 V167.8Z" fill="#050505" opacity=".3"/>
+    <rect x="134.536" y="134.536" width="530.928" height="710.928" fill="none" stroke="#3b3b3b" stroke-opacity=".35" stroke-width="1"/>
+    <rect x="167.8" y="167.8" width="464.4" height="644.4" fill="#fbf9f4"/>
+    <rect x="167.8" y="167.8" width="464.4" height="644.4" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+    <svg x="216.4" y="216.4" width="367.2" height="547.1999999999999" style="width:367.2px;height:547.1999999999999px" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="f4_ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf70"/><stop offset="1" stop-color="#ff6f61"/></linearGradient></defs>
+    <rect width="400" height="500" fill="url(#f4_ar)"/><circle cx="211" cy="103" r="20" fill="#fff" opacity="0.27"/><circle cx="18" cy="53" r="21" fill="#fff" opacity="0.16"/><circle cx="190" cy="330" r="14" fill="#fff" opacity="0.14"/><circle cx="231" cy="333" r="19" fill="#fff" opacity="0.13"/><circle cx="78" cy="149" r="8" fill="#fff" opacity="0.22"/><circle cx="318" cy="279" r="17" fill="#fff" opacity="0.14"/><circle cx="280" cy="201" r="8" fill="#fff" opacity="0.14"/><circle cx="389" cy="310" r="19" fill="#fff" opacity="0.14"/><circle cx="387" cy="255" r="18" fill="#fff" opacity="0.25"/><circle cx="226" cy="288" r="19" fill="#fff" opacity="0.24"/><circle cx="19" cy="70" r="15" fill="#fff" opacity="0.25"/><circle cx="264" cy="139" r="13" fill="#fff" opacity="0.20"/>
+    <g>
+    <circle cx="110" cy="230" r="18" fill="#2d3142"/><path d="M92,228.8 Q110,195.8 128,228.8 Q110,213.8 92,228.8Z" fill="#111"/>
+    <path d="M74,396.8 Q74,257.6 110,252.8 Q146,257.6 146,396.8Z" fill="#2d3142"/>
+  </g>
+    <g>
+    <circle cx="200" cy="210" r="19.5" fill="#ef476f"/><path d="M180.5,208.7 Q200,172.95 219.5,208.7 Q200,192.45 180.5,208.7Z" fill="#222"/>
+    <path d="M161,403.7 Q161,239.89999999999998 200,234.7 Q239,239.89999999999998 239,403.7Z" fill="#ef476f"/>
+  </g>
+    <g>
+    <circle cx="290" cy="230" r="18" fill="#118ab2"/><path d="M272,228.8 Q290,195.8 308,228.8 Q290,213.8 272,228.8Z" fill="#111"/>
+    <path d="M254,396.8 Q254,257.6 290,252.8 Q326,257.6 326,396.8Z" fill="#118ab2"/>
+  </g></svg>
+    <rect x="216.4" y="216.4" width="367.2" height="547.1999999999999" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1.5"/>
+    <path d="M216.4,216.4 h367.2 l-128.51999999999998,547.1999999999999 h-165.24z" fill="#fff" opacity=".06"/>
+    
+  </g></g></svg>

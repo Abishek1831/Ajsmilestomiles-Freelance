@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Corporate Appreciation Frame with Name Plate"><defs>
+    <linearGradient id="f29_wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2ece3"/><stop offset="1" stop-color="#e3d9cb"/></linearGradient>
+    <radialGradient id="f29_glow" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="f29_gr" width="120" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)">
+      <path d="M0 3 Q30 0 60 4 T120 3 M0 9 Q35 12 70 8 T120 10" stroke="#000" stroke-opacity=".18" stroke-width="1.2" fill="none"/></pattern>
+    <filter id="f29_shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2b1d12" flood-opacity=".32"/></filter>
+    <filter id="f29_soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2b1d12" flood-opacity=".28"/></filter>
+  </defs><rect width="800" height="1000" fill="url(#f29_wall)"/><rect width="800" height="1000" fill="url(#f29_glow)"/><rect y="782" width="800" height="218" fill="#d8cfc1"/>
+      <rect y="754" width="800" height="30" fill="#8a6446"/><rect y="754" width="800" height="7" fill="#b88a62"/>
+      <rect x="40" y="784" width="720" height="150" fill="#9b7352" opacity=".0"/>
+      <g filter="url(#f29_soft)"><g>
+    <rect x="287.9" y="271" width="304.2" height="429" fill="#5b3a27"/><rect x="287.9" y="271" width="304.2" height="429" fill="url(#f29_gr)" opacity=".5"/>
+    <path d="M287.9,271 H592.0999999999999 L563.2009999999999,299.899 H316.799Z" fill="#8a5d40" opacity=".55"/>
+    <path d="M287.9,700 H592.0999999999999 L563.2009999999999,671.101 H316.799Z" fill="#34200f" opacity=".6"/>
+    <path d="M287.9,271 V700 L316.799,671.101 V299.899Z" fill="#8a5d40" opacity=".25"/>
+    <path d="M592.0999999999999,271 V700 L563.2009999999999,671.101 V299.899Z" fill="#34200f" opacity=".3"/>
+    <rect x="291.36787999999996" y="274.46788" width="297.26424" height="422.06424" fill="none" stroke="#8a5d40" stroke-opacity=".35" stroke-width="1"/>
+    <rect x="316.799" y="299.899" width="246.402" height="371.202" fill="#fbf9f4"/>
+    <rect x="316.799" y="299.899" width="246.402" height="371.202" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+    <svg x="344.17699999999996" y="327.277" width="191.646" height="316.446" style="width:191.646px;height:316.446px" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="f29_ak" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#efe6cf"/></linearGradient></defs>
+    <rect width="400" height="500" fill="url(#f29_ak)"/>
+    <rect x="22" y="22" width="356" height="456" fill="none" stroke="#b9892f" stroke-width="3"/>
+    <rect x="34" y="34" width="332" height="432" fill="none" stroke="#b9892f" stroke-width="1"/>
+    <text x="200" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#1f1f1f" letter-spacing="4">CERTIFICATE</text>
+    <text x="200" y="132" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#7a6a43" letter-spacing="5">OF APPRECIATION</text>
+    <circle cx="200" cy="215" r="42" fill="#d4a63c"/><circle cx="200" cy="215" r="34" fill="none" stroke="#fff3c4" stroke-width="2"/>
+    <path d="M200 192 l7.4 15 16.6 2.4 -12 11.7 2.8 16.5 -14.8 -7.8 -14.8 7.8 2.8 -16.5 -12 -11.7 16.6 -2.4z" fill="#fff3c4"/>
+    <path d="M176 250 l-14 52 26 -14 14 20 8 -50z" fill="#c1121f"/><path d="M224 250 l14 52 -26 -14 -14 20 -8 -50z" fill="#9d0b17"/>
+    <rect x="96" y="332" width="208" height="8" rx="4" fill="#1f1f1f" opacity=".75"/>
+    <rect x="120" y="356" width="160" height="6" rx="3" fill="#1f1f1f" opacity=".3"/>
+    <rect x="140" y="374" width="120" height="6" rx="3" fill="#1f1f1f" opacity=".3"/>
+    <path d="M110 428 q16 -26 28 -4 q10 14 22 -6 q8 -12 18 2" stroke="#1f1f1f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <rect x="236" y="430" width="70" height="2" fill="#1f1f1f" opacity=".5"/></svg>
+    <rect x="344.17699999999996" y="327.277" width="191.646" height="316.446" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1.5"/>
+    <path d="M344.17699999999996,327.277 h191.646 l-67.0761,316.446 h-86.24069999999999z" fill="#fff" opacity=".06"/>
+    <rect x="379.15999999999997" y="677.45878" width="121.68" height="16.18344" rx="2" fill="#d8b350"/><rect x="381.15999999999997" y="679.45878" width="117.68" height="12.183440000000001" rx="1" fill="none" stroke="#7a5a12" stroke-width=".7"/><text x="440" y="689.01838" text-anchor="middle" font-family="Georgia,serif" font-size="7.80273" fill="#3b2a07" letter-spacing="1">BEST PERFORMER 2026</text>
+  </g></g>
+      <rect x="317.9" y="700" width="244.2" height="4" fill="#000" opacity=".12"/>
+      <g>
+        <path d="M118 754 h74 l-10 -110 h-54z" fill="#f6f1e8"/><path d="M118 754 h74 l-3 -34 h-68z" fill="#e6ded0"/>
+        <path d="M155 644 Q130 570 100 530 M155 644 Q165 550 185 510 M155 644 Q190 590 238 570" stroke="#4f8a4b" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="100" cy="528" rx="22" ry="11" fill="#5fa05a" transform="rotate(-30 100 528)"/>
+        <ellipse cx="186" cy="506" rx="22" ry="11" fill="#5fa05a" transform="rotate(50 186 506)"/>
+        <ellipse cx="240" cy="568" rx="22" ry="11" fill="#5fa05a" transform="rotate(15 240 568)"/>
+      </g>
+      <g><rect x="640" y="708" width="46" height="46" rx="4" fill="#e63946"/><rect x="660" y="708" width="6" height="46" fill="#fff" opacity=".6"/><path d="M663 708 q-16 -22 -4 -26 q14 0 4 26 q10 -26 24 -20 q8 8 -24 20z" fill="#e63946"/></g></svg>

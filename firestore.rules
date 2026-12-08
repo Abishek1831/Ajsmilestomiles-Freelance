@@ -1,0 +1,109 @@
+// Firestore security rules for AJ Smiles For Miles
+// Publish: Firebase console -> Firestore Database -> Rules  (or: firebase deploy --only firestore:rules)
+//
+// ADMIN ROLE
+//   An account is an administrator only if a document exists at  admins/<its UID>  with  { role: "admin" }.
+//   Clients can never write to "admins" — create the document by hand in the Firebase console:
+//     Firestore -> Start collection "admins" -> Document ID = the admin's UID (Authentication -> Users)
+//     -> field  role (string) = admin
+//
+// WHAT THE PUBLIC CAN DO
+//   - read products and categories (the storefront)
+//   - read ONE order's tracking status (orderStatus/<order number>) — status only, no personal details
+//   - CREATE an order (checkout). Orders can't be read, edited or deleted by customers.
+//     A new order must start as status "Pending" / paymentStatus "Pending" / stockDeducted false,
+//     so a customer can never mark their own order paid, confirmed or shipped.
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Lets a signed-in user check whether THEY are an admin. Nobody can list or write this collection.
+    match /admins/{uid} {
+      allow get: if signedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    match /products/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /categories/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Coupons: a customer can look up ONE coupon by typing its code (get) but only an admin can list them. Only admins write.
+    match /coupons/{code} {
+      allow get: if true;
+      allow list: if isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // Public tracking record: status only, no personal details. Anyone who knows an order number can read
+    // THIS document (so customers can track on any device) but nobody can list them. Only an admin can change it.
+    function validNewOrderStatus(orderId, d) {
+      return orderId.matches('^AJ[0-9A-Z]{6,14}$')
+        && d.keys().hasOnly(['status', 'paymentStatus', 'total', 'createdAt', 'updatedAt'])
+        && d.status == 'Pending'
+        && d.paymentStatus == 'Pending'
+        && d.total is number && d.total > 0 && d.total <= 500000
+        && d.createdAt == request.time
+        && d.updatedAt == request.time;
+    }
+
+    match /orderStatus/{orderId} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if isAdmin() || validNewOrderStatus(orderId, request.resource.data);
+      allow update, delete: if isAdmin();
+    }
+
+    function validNewOrder(orderId, d) {
+      return d.keys().hasOnly(['orderId', 'customer', 'items', 'subtotal', 'shippingCharge', 'shippingZone',
+                               'discount', 'total', 'customization', 'photos', 'payment', 'paymentStatus', 'status',
+                               'stockDeducted', 'history', 'createdAt'])
+        && d.keys().hasAll(['orderId', 'customer', 'items', 'total', 'payment', 'paymentStatus', 'status',
+                            'stockDeducted', 'createdAt'])
+        && orderId.matches('^AJ[0-9A-Z]{6,14}$')
+        && d.orderId == orderId
+        && d.status == 'Pending'
+        && d.paymentStatus == 'Pending'
+        && d.stockDeducted == false
+        && d.createdAt == request.time
+        && d.items is list && d.items.size() > 0 && d.items.size() <= 40
+        && d.total is number && d.total > 0 && d.total <= 500000
+        && d.customer is map
+        && d.customer.name is string && d.customer.name.size() > 1 && d.customer.name.size() <= 100
+        && d.customer.phone is string && d.customer.phone.size() >= 10 && d.customer.phone.size() <= 15
+        && d.customer.address is string && d.customer.address.size() > 3 && d.customer.address.size() <= 500
+        && d.payment is map
+        && (!('customization' in d) || (d.customization is string && d.customization.size() <= 600))
+        // customer photos: a short list of links (uploaded to Cloudinary before the order is placed)
+        && (!('photos' in d) || (d.photos is list && d.photos.size() <= 8));
+    }
+
+    match /orders/{orderId} {
+      allow read: if isAdmin();
+      allow create: if validNewOrder(orderId, request.resource.data);
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // Everything else is locked.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

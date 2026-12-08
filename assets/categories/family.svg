@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Family &amp; Memorial"><defs>
+    <linearGradient id="f34_wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2ece3"/><stop offset="1" stop-color="#e3d9cb"/></linearGradient>
+    <radialGradient id="f34_glow" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="f34_gr" width="120" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)">
+      <path d="M0 3 Q30 0 60 4 T120 3 M0 9 Q35 12 70 8 T120 10" stroke="#000" stroke-opacity=".18" stroke-width="1.2" fill="none"/></pattern>
+    <filter id="f34_shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2b1d12" flood-opacity=".32"/></filter>
+    <filter id="f34_soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2b1d12" flood-opacity=".28"/></filter>
+  </defs><rect width="800" height="1000" fill="url(#f34_wall)"/><rect width="800" height="1000" fill="url(#f34_glow)"/><g filter="url(#f34_shadow)"><g>
+    <rect x="120" y="140" width="560" height="700" fill="#f3efe8"/>
+    <path d="M120,140 H680 L626.8,193.2 H173.2Z" fill="#ffffff" opacity=".55"/>
+    <path d="M120,840 H680 L626.8,786.8 H173.2Z" fill="#cfc7ba" opacity=".6"/>
+    <path d="M120,140 V840 L173.2,786.8 V193.2Z" fill="#ffffff" opacity=".25"/>
+    <path d="M680,140 V840 L626.8,786.8 V193.2Z" fill="#cfc7ba" opacity=".3"/>
+    <rect x="126.384" y="146.38400000000001" width="547.232" height="687.232" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+    <rect x="173.2" y="193.2" width="453.6" height="593.6" fill="#fbf9f4"/>
+    <rect x="173.2" y="193.2" width="453.6" height="593.6" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+    <svg x="223.6" y="243.6" width="352.8" height="492.8" style="width:352.8px;height:492.8px" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="f34_ab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6ff"/><stop offset="1" stop-color="#fff2f0"/></linearGradient></defs>
+    <rect width="400" height="500" fill="url(#f34_ab)"/><path d="M60,58 l3.5,8 8.5,.8 -6.5,5.6 2,8.4 -7.5,-4.5 -7.5,4.5 2,-8.4 -6.5,-5.6 8.5,-.8z" fill="#ffd166" opacity="0.6"/><path d="M330,78 l3.5,8 8.5,.8 -6.5,5.6 2,8.4 -7.5,-4.5 -7.5,4.5 2,-8.4 -6.5,-5.6 8.5,-.8z" fill="#ffd166" opacity="0.75"/><path d="M90,388 l3.5,8 8.5,.8 -6.5,5.6 2,8.4 -7.5,-4.5 -7.5,4.5 2,-8.4 -6.5,-5.6 8.5,-.8z" fill="#ffd166" opacity="0.8999999999999999"/><path d="M320,408 l3.5,8 8.5,.8 -6.5,5.6 2,8.4 -7.5,-4.5 -7.5,4.5 2,-8.4 -6.5,-5.6 8.5,-.8z" fill="#ffd166" opacity="0.6"/><path d="M200,38 l3.5,8 8.5,.8 -6.5,5.6 2,8.4 -7.5,-4.5 -7.5,4.5 2,-8.4 -6.5,-5.6 8.5,-.8z" fill="#ffd166" opacity="0.75"/>
+    <path d="M286 120 a46 46 0 1 0 0 90 a60 60 0 0 1 0 -90z" fill="#fff6c9" opacity=".9"/>
+    <path d="M118 440 Q200 330 282 440 V500 H118Z" fill="#ffd6e0"/>
+    <circle cx="200" cy="290" r="92" fill="#f6c9a6"/>
+    <circle cx="112" cy="296" r="18" fill="#f1bb96"/><circle cx="288" cy="296" r="18" fill="#f1bb96"/>
+    <path d="M118 268 Q200 170 282 268 Q200 232 118 268Z" fill="#9ed0f5"/>
+    <circle cx="200" cy="190" r="14" fill="#fff"/>
+    <circle cx="168" cy="292" r="8" fill="#3b2a24"/><circle cx="232" cy="292" r="8" fill="#3b2a24"/>
+    <circle cx="171" cy="289" r="2.6" fill="#fff"/><circle cx="235" cy="289" r="2.6" fill="#fff"/>
+    <circle cx="150" cy="324" r="14" fill="#f59fa0" opacity=".55"/><circle cx="250" cy="324" r="14" fill="#f59fa0" opacity=".55"/>
+    <path d="M178 330 Q200 354 222 330" stroke="#c4535a" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+    <rect x="223.6" y="243.6" width="352.8" height="492.8" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1.5"/>
+    <path d="M223.6,243.6 h352.8 l-123.47999999999999,492.8 h-158.76000000000002z" fill="#fff" opacity=".06"/>
+    
+  </g></g></svg>

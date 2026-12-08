@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mini Return Gift Frame (Set)"><defs>
+    <linearGradient id="f27_wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2ece3"/><stop offset="1" stop-color="#e3d9cb"/></linearGradient>
+    <radialGradient id="f27_glow" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="f27_gr" width="120" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)">
+      <path d="M0 3 Q30 0 60 4 T120 3 M0 9 Q35 12 70 8 T120 10" stroke="#000" stroke-opacity=".18" stroke-width="1.2" fill="none"/></pattern>
+    <filter id="f27_shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#2b1d12" flood-opacity=".32"/></filter>
+    <filter id="f27_soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2b1d12" flood-opacity=".28"/></filter>
+  </defs><rect width="800" height="1000" fill="url(#f27_wall)"/><rect width="800" height="1000" fill="url(#f27_glow)"/><g transform="translate(-170 -100) scale(1.75)" filter="url(#f27_soft)"><g>
+    <rect x="200" y="140" width="560" height="840" fill="#c39a3f"/>
+    <path d="M200,140 H760 L720.8,179.2 H239.2Z" fill="#ecd58f" opacity=".55"/>
+    <path d="M200,980 H760 L720.8,940.8 H239.2Z" fill="#86621a" opacity=".6"/>
+    <path d="M200,140 V980 L239.2,940.8 V179.2Z" fill="#ecd58f" opacity=".25"/>
+    <path d="M760,140 V980 L720.8,940.8 V179.2Z" fill="#86621a" opacity=".3"/>
+    <rect x="204.704" y="144.704" width="550.592" height="830.592" fill="none" stroke="#ecd58f" stroke-opacity=".35" stroke-width="1"/>
+    <rect x="239.2" y="179.2" width="481.6" height="761.6" fill="#fbf9f4"/>
+    <rect x="239.2" y="179.2" width="481.6" height="761.6" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+    <svg x="289.59999999999997" y="229.6" width="380.8" height="660.8000000000001" style="width:380.8px;height:660.8000000000001px" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="f27_ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9a8"/><stop offset=".6" stop-color="#f29a8a"/><stop offset="1" stop-color="#c94c63"/></linearGradient></defs>
+    <rect width="400" height="500" fill="url(#f27_ac)"/><circle cx="260" cy="317" r="11" fill="#fff" opacity="0.12"/><circle cx="91" cy="266" r="10" fill="#fff" opacity="0.17"/><circle cx="321" cy="119" r="17" fill="#fff" opacity="0.27"/><circle cx="381" cy="182" r="11" fill="#fff" opacity="0.19"/><circle cx="178" cy="204" r="11" fill="#fff" opacity="0.26"/><circle cx="47" cy="273" r="7" fill="#fff" opacity="0.16"/><circle cx="176" cy="189" r="17" fill="#fff" opacity="0.23"/><circle cx="294" cy="130" r="21" fill="#fff" opacity="0.11"/><circle cx="25" cy="143" r="22" fill="#fff" opacity="0.12"/><circle cx="312" cy="223" r="21" fill="#fff" opacity="0.17"/><circle cx="307" cy="276" r="17" fill="#fff" opacity="0.23"/><circle cx="121" cy="310" r="20" fill="#fff" opacity="0.26"/><circle cx="256" cy="166" r="19" fill="#fff" opacity="0.16"/><circle cx="82" cy="176" r="10" fill="#fff" opacity="0.18"/>
+    <g>
+    <circle cx="168" cy="205" r="23.25" fill="#3a1c22"/><path d="M144.75,203.45 Q168,160.825 191.25,203.45 Q168,184.075 144.75,203.45Z" fill="#1e0d10"/>
+    <path d="M121.5,420.45 Q121.5,240.64999999999998 168,234.45 Q214.5,240.64999999999998 214.5,420.45Z" fill="#3a1c22"/>
+  </g>
+    <g>
+    <circle cx="240" cy="195" r="25.5" fill="#2a1418"/><path d="M214.5,193.3 Q240,146.55 265.5,193.3 Q240,172.05 214.5,193.3Z" fill="#120709"/>
+    <path d="M178.8,448.3 Q178.8,234.10000000000002 240,227.3 Q301.2,234.10000000000002 301.2,448.3Z" fill="#2a1418"/>
+  </g>
+    <path d="M200,136.5 C161.5,111.75 179.1,87 200,104.6 C220.9,87 238.5,111.75 200,136.5Z" fill="#fff" opacity=".85"/>
+    <rect y="430" width="400" height="70" fill="#7a2f45" opacity=".55"/></svg>
+    <rect x="289.59999999999997" y="229.6" width="380.8" height="660.8000000000001" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1.5"/>
+    <path d="M289.59999999999997,229.6 h380.8 l-133.28,660.8000000000001 h-171.36z" fill="#fff" opacity=".06"/>
+    
+  </g></g></svg>
